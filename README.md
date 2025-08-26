@@ -1,4 +1,4 @@
-# Business Fraud Detection — Accredian Assignment
+# Business Fraud Detection
 
 This notebook presents an end-to-end workflow for detecting fraudulent financial transactions.  
 The dataset contains ~6.36M records and 10 features. The objective is to build and evaluate a predictive model that accurately flags fraudulent transactions and provides actionable insights for prevention.
